@@ -1,5 +1,7 @@
 # TAKA-tales 本地 4B 模型（v7–v12）完整评测与训练演进报告
 
+**中文** | [English](./v7-v12-eval-and-training-report_EN.md)
+
 > 本文档完整记录了 `Qwen3.5-4B`（Q4_K_M 量化，部署于本地 Apple Silicon M4 16GB / Ollama 0.40.18）在 **815 条** 儿童互动叙事回归集上的 **v7 → v8 → v9 → v10（RPO+DPO）→ v11（纯文本扩量）→ 原版基座基准 → Model Soup 权重融合 → v12（1:1 线上 Harness Prompt 对齐）** 全周期实验设计、评测体系、数据构建、全量指标对比、失败归因与工程结论，统一以生产环境 `v6`（`deepseek-v4-flash`）作为参照基线。
 
 ---
